@@ -51,16 +51,6 @@ One quick workaround for local development is to use a browser extension that te
 - **Alternative Approaches:**  
   The best practice is to configure the server you are requesting data from to send the correct CORS headers. Use this extension only as a last resort or for quick prototyping.
 
----
-
-## Troubleshooting
-
-- If you don't see the extension icon, click the puzzle piece (Extensions) in Chrome and pin the extension.
-- If your requests still fail, check that the extension is enabled and reload your page.
-- Some APIs may implement their own CORS checks and may still reject requests.
-
----
-
 ## Further Reading
 
 - [Cross-Origin Resource Sharing (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
